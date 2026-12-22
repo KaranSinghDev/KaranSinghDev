@@ -31,6 +31,6 @@ I am an AI researcher working on the $\color{gray}{\text{grey}}$ areas of AI, in
 - **Systems:** Docker, Kubernetes, Kafka, Spark
 
 ## Connect
-[Website]([his new website](https://karansingh-portfolio.vercel.app)) · [Email](karansingh25822@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karansinghdev/) · [ORCID](https://orcid.org/0009-0000-0920-2379)
+[Portfolio](https://karansingh-portfolio.vercel.app) · [Email](karansingh25822@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karansinghdev/) · [ORCID](https://orcid.org/0009-0000-0920-2379)
 
 Open to collaborations and research roles in AI safety.
