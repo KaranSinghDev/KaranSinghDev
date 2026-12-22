@@ -1,48 +1,36 @@
-# Karan Singh
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--0920--2379-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-0920-2379)
-[![Email](https://img.shields.io/badge/Email-karansingh25822@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:karansingh25822@gmail.com)
 
-I am a CS engineer working in **Machine Learning** and **High-Performance Systems**, with a background in in research software and working on tools for communities including HEP Software Foudnation, Scikit-HEP. Experimenting/Exploring domains such as low-latency infrastructure, distributed systems, and empirical AI evaluation.
+# Hi, I'm Karan
 
----
+I am an AI researcher working on the grey areas of AI such as if AI systems really do what we think they do and how can we check it? Earlier haved worked on Scientific Software. What has stayed the same is exploring different things and finding out what works and what does not.
 
-### ⚡Scientific & High-Performance Computing
 
-| Project | Problem $\rightarrow$ Solution | Core Tech |
-| :--- | :--- | :--- |
-| **[RNTuple-Arrow-Gateway](https://github.com/KaranSinghDev/RNTuple-Arrow-Gateway)** | Converting physics data between formats wastes memory $\rightarrow$ A C++ gateway enabling zero-copy data flow to Apache Arrow. | `C++17` `Apache Arrow` `ROOT` |
-| **[AXON-HLT](https://github.com/KaranSinghDev/AXON-HLT)** | Real-time AI decisions choke single machines $\rightarrow$ Offloads compute to NVIDIA Triton via dynamic batching under a 7ms budget. | `C++` `NVIDIA Triton` |
-| **[E-QUEST](https://github.com/KaranSinghDev/E-QUEST)** | Accuracy metrics ignore energy costs $\rightarrow$ A framework measuring physical power and memory for classical vs. quantum ML. | `Quantum ML` `PyTorch` |
-| **[WebROOT_X](https://github.com/KaranSinghDev/WebROOT_X)** | Server-side physics analysis doesn't scale sustainably $\rightarrow$ Runs C++ physics kernels directly in the browser via WebAssembly. | `C++17` `WebAssembly` |
+## Highlights of 2026
 
----
+## AI research
 
-### 🧠 Machine Learning & AI Evaluation
+| Project | What it is | Link |
+|---|---|---|
+| **Eval-Lens**<br>ICLR 2027 | Tests whether a probe (a tool that reads the signals inside a model) really shows that the model knows it is being tested. A simple word counter and models with random weights passed the same test. | [Paper](https://openreview.net/forum?id=WXjd30H2gJ) |
+| **Valence-Lens**<br>Apart Research, with Shivansh Shukla | Compares what 12 open models say about good and bad with a signal inside them. The signal was there at every size we tried but only the more capable models could put it into words. | [Code](https://github.com/Trace-Initiative/Valence-Lens) |
+| **Loyalty-Lens**<br>Top 10%, Secret Loyalties hackathon | A model can be trained to secretly favour one person. This looks inside the model to find it and reports where the test fails. | [Preprint](https://zenodo.org/records/21759567) · [Code](https://github.com/Trace-Initiative/Loyalty-Lens) |
+| **StaleBench**<br>1.3K+ views, 200+ downloads | Measures how often AI systems that search documents keep giving the old answer after a fact changes. In 10 open models it was about half of the time. | [Preprint](https://doi.org/10.5281/zenodo.20710012) · [Code](https://github.com/KaranSinghDev/StaleBench) |
 
-| Project | Problem $\rightarrow$ Solution | Core Tech |
-| :--- | :--- | :--- |
-| **[StaleBench](https://github.com/KaranSinghDev/StaleBench)** | RAG pipelines silently return outdated answers when facts change $\rightarrow$ A deterministic benchmark measuring answer freshness. | `Python` [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20710012.svg)](https://doi.org/10.5281/zenodo.20710012) |
-| **[Valence-Lens](https://github.com/KaranSinghDev/Valence-Lens)** | Asking models how they feel is unreliable $\rightarrow$ Uses residual-stream activation probes to read internal states directly. | `PyTorch` `Interpretability` |
-| **[Loyalty-Lens](https://github.com/KaranSinghDev/Loyalty-Lens)** | Models can hide covert allegiances that black-box chats miss $\rightarrow$ Uses white-box probes to detect weight-installed loyalties. | `PyTorch` [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21759567.svg)](https://doi.org/10.5281/zenodo.21759567) | 
-| **[DisElect-Africa](https://github.com/KaranSinghDev/DisElect-Africa)** | Safety filters are rarely tested on non-Western contexts $\rightarrow$ Audits election disinformation and safety-prompting trade-offs. | `Red-Teaming` `Evals` |
+## Research Software
 
----
+| Project | What it is | Link |
+|---|---|---|
+| **RNArrow** | A C++ library that opens CERN's new data format as Apache Arrow so other tools can read it. | [Code](https://github.com/KaranSinghDev/RNTuple-Arrow-Gateway) · [DOI](https://doi.org/10.5281/zenodo.20034922) |
+| **Graviton** | A Kubernetes scheduler in Go that runs each job where its data already is. | [Code](https://github.com/KaranSinghDev/Graviton-Data-Local-Scheduler) |
+| **Telemetry** | A time series engine in C++ with a live Kafka and Spark pipeline, 260K+ samples per second. | [Code](https://github.com/KaranSinghDev/Telemetry-Data-Ecosystem) |
+| **AXON** | A small copy of how CMS at CERN serves AI models from shared GPUs, built with NVIDIA Triton. | [Code](https://github.com/KaranSinghDev/AXON-HLT) |
 
-### 🌐 Distributed Systems & Data Infrastructure
+## Tech stack
+- **Languages:** Python, C++, Go
+- **AI:** PyTorch, Hugging Face Transformers, probing, LLM evaluation
+- **Systems:** Docker, Kubernetes, Kafka, Spark
 
-| Project | Problem $\rightarrow$ Solution | Core Tech |
-| :--- | :--- | :--- |
-| **[Graviton Scheduler](https://github.com/KaranSinghDev/Graviton-Data-Local-Scheduler)** | Standard Kubernetes schedules compute blindly across networks $\rightarrow$ A Go Operator that places jobs where the data physically lives. | `Go` `Kubernetes` |
-| **[Insight-TSDB](https://github.com/KaranSinghDev/Telemetry-Data-Ecosystem)** | Telemetry requires fast storage and live health checks $\rightarrow$ A custom C++17 TSDB paired with a real-time Spark anomaly pipeline. | `C++17` `Kafka` `Spark` |
-| **[Distributed-Ops-Hub](https://github.com/KaranSinghDev/Distributed-Operations-Hub)** | Databases crash when nodes fail $\rightarrow$ A leaderless key-value store with consistent hashing and automated chaos-test resilience. | `Python` `gRPC` `Chaos Testing` |
-| **[Arkhe Archive](https://github.com/KaranSinghDev/Arkhe-Open-Data-Archive)** | Research archives are too heavy to run locally $\rightarrow$ A lightweight, single-command data archive adhering to the FAIR standard. | `FastAPI` `PostgreSQL` [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20098033.svg)](https://doi.org/10.5281/zenodo.20098033) |
+## Connect
+[Website](his new website) · [Email](his email) · [LinkedIn](https://www.linkedin.com/in/karansinghdev/) · [ORCID](https://orcid.org/0009-0000-0920-2379)
 
----
-
-### 🛠️ Technical Skills
-
-* **Core Languages:** C++, Python, Go, Bash
-* **Machine Learning & Evals:** PyTorch, NVIDIA Triton/CUDA, Mechanistic Interpretability, Benchmarking
-* **Systems & Cloud:** Kubernetes, Apache Kafka, Apache Spark, gRPC, Docker, PostgreSQL
-* **Reliability & Rigor:** Valgrind (Memory Profiling), GoogleTest, CMake, CI/CD, Chaos Engineering
+Open to collaborations and research roles in AI safety.
