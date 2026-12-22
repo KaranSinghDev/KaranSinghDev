@@ -2,7 +2,7 @@
 
 # Hi, I'm Karan
 
-I am an AI researcher working on the $\color{gray}{\text{grey}}$ areas of AI such as if AI systems really do what we think they do and how can we check it? Earlier haved worked on Scientific Software. What has stayed the same is exploring different things and finding out what works and what does not.
+I am an AI researcher working on the $\color{gray}{\text{grey}}$ areas of AI, including building tools to check them. Previously worked on Scientific Software and ML algorithms. What has stayed the same is the interest to explore different things and find out what works and what does not.
 
 
 ## Highlights of 2026
